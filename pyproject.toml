@@ -1,0 +1,17 @@
+[project]
+name = "clean-arch-fastapi"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "sqlalchemy",
+    "alembic",
+    "psycopg2-binary",
+    "slowapi",
+    "passlib",
+    "bcrypt",
+    "python-multipart",
+    "email-validator"
+]
